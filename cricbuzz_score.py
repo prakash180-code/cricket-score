@@ -16,7 +16,9 @@ def main():
 
     with sync_playwright() as p:
 
-        browser = p.chromium.launch(headless=HEADLESS)
+        browser = p.firefox.launch(
+    headless=True
+)
 
         page = browser.new_page(
             viewport={"width": 1366, "height": 768}
